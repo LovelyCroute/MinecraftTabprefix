@@ -1,0 +1,25 @@
+name: TabPrefix
+version: '1.0.0'
+main: top.touchstudio.tabprefix.TabPrefixPlugin
+api-version: '1.21'
+authors: [ TouchStudio ]
+description: Tab列表玩家名前缀插件
+softdepend: [ Money ]
+
+commands:
+  tabprefix:
+    description: Tab前缀管理命令
+    usage: /<command> <set|remove|reload> [玩家] [前缀]
+    aliases: [prefix]
+  title:
+    description: 打开头衔修改界面
+    usage: /<command>
+    aliases: [头衔]
+
+permissions:
+  tabprefix.admin:
+    description: 管理员权限
+    default: op
+  tabprefix.use:
+    description: 玩家使用头衔功能
+    default: true
